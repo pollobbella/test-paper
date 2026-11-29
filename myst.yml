@@ -9,6 +9,17 @@ project:
   title: A review test paper
   github: https://github.com/test-org-for-journal/test-paper
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
+  authors:
+    - name:
+        given: Test
+        family: Author
+      orcid: 0000-0002-1825-0097
+      affiliations:
+        - Review Institute
+      roles:
+        - writing - original draft
+  keywords:
+    - testing
   # authors:
   #   - name:
   #       given: Ada
