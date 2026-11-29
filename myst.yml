@@ -5,8 +5,8 @@ version: 1
 project:
   # A fresh id, unique in this journal. The Journal checks reject this placeholder.
   # https://scholar.nexus/oaktree-sapling/guide/journal-yml#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: rt-2026-test-paper
+  title: A review test paper
   github: https://github.com/test-org-for-journal/test-paper
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
   # authors:
